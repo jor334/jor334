@@ -5,7 +5,7 @@ x<div align="center">
 ### Ingeniero de Sistemas | Desarrollador Fullstack | Orquestación de Agentes | Especialista en drones
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-jose-ortiz-rouille/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=react&logoColor=22d3ee)(https://juanjoseortiz.vercel.app/es)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=react&logoColor=22d3ee)](https://juanjoseortiz.vercel.app/es)
 
 
 </div>
