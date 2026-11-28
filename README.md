@@ -1,11 +1,11 @@
-<div align="center">
+x<div align="center">
 
 # 👋 Hola, soy Juan José Ortiz Rouille
 
 ### Ingeniero de Sistemas | Desarrollador Fullstack | Orquestación de Agentes | Especialista en drones
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-jose-ortiz-rouille/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f172a?style=for-the-badge&logo=react&logoColor=22d3ee)](https://portfolio-gamma-ten-xctktpp4pd.vercel.app/)
+[![Portfolio](https://juanjoseortiz.vercel.app/es)
 
 
 </div>
